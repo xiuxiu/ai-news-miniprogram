@@ -1,0 +1,24 @@
+<!--newsDetail.wxml-->
+<view class="container">
+  <image class="cover-image" src="{{news.image}}" mode="aspectFill"></image>
+  
+  <view class="content">
+    <text class="title">{{news.title}}</text>
+    <text class="meta">{{news.source}} · {{news.time}}</text>
+    
+    <view class="section">
+      <text class="section-title">摘要</text>
+      <text class="section-content">{{news.summary}}</text>
+    </view>
+    
+    <view class="section">
+      <text class="section-title">详细内容</text>
+      <text class="section-content">{{news.content}}</text>
+    </view>
+    
+    <view class="actions">
+      <button class="share-btn" open-type="share">分享给朋友</button>
+      <button class="link-btn" bindtap="openLink">阅读原文</button>
+    </view>
+  </view>
+</view>

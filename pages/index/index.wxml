@@ -1,0 +1,29 @@
+<!--index.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">AI 资讯日报</text>
+    <text class="date">{{date}}</text>
+  </view>
+
+  <view class="summary">
+    <text class="summary-title">今日摘要</text>
+    <text class="summary-content">{{summary}}</text>
+  </view>
+
+  <view class="news-list">
+    <block wx:for="{{news}}" wx:key="id">
+      <view class="news-item" bindtap="goToDetail" data-index="{{index}}">
+        <image class="news-image" src="{{item.image}}" mode="aspectFill"></image>
+        <view class="news-info">
+          <text class="news-title">{{item.title}}</text>
+          <text class="news-desc">{{item.description}}</text>
+          <text class="news-source">{{item.source}} · {{item.time}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <view class="refresh" bindtap="refreshNews">
+    <text>🔄 刷新资讯</text>
+  </view>
+</view>
